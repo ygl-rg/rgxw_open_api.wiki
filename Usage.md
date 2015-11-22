@@ -17,7 +17,8 @@ Python version:
     
     past = curr - datetime.timedelta(hours=1)
  
-    arg = {"start_ts": time.mktime(past.timetuple()), "stop_ts": time.mktime(past.timetuple(),
+    arg = {"start_ts": time.mktime(past.timetuple()), 
+           "stop_ts": time.mktime(past.timetuple(),
            "coordinates": [[104.9288883805275, 11.530217579716318],
                            [104.93073374032974, 11.530643328432644],
                            [104.9308168888092, 11.530446222625688],
