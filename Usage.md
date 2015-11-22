@@ -33,5 +33,7 @@ Python version:
 client ought to check result['error']. If nothing happens, result['error'] will always be null otherwise 
 there will be a json object which indicates what happened.
 
+Note: the first element of a coordinates array must be the same as the last element otherwise this function won't work.
+
 
 
