@@ -3,9 +3,9 @@ API References
 
 ### Tenant API
 
-#### &nbsp; GeoFindTrafficEvents
+#### &nbsp; GeoFindTrafficEvent
 
-> format: {"method": "GeoFindTrafficEvents", "params": [api_key, arg], "id": 1}
+> format: {"method": "GeoFindTrafficEvent", "params": [api_key, arg], "id": 1}
 
 > return: a list of TrafficEvent
 
