@@ -5,13 +5,13 @@ Data Type References
 
 > {
 
-> "cts": double, timestamp
+> "cts": double, event created time, timestamp
 
 > "speed": double, unit: km,
 
 > "loc": GeoJson Point Object {"type": Point", "coordinates":[longitude, latitude]}
 
-> "direction": int 0-360 degrees
+> "direction": integer, 0-360 degrees
 
 > }
 
